@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-05T10:44:48.470Z",
+  "argv": [
+    "/opt/node22/bin/node",
+    "/home/user/airtribe-backend-projects/test/api.test.js"
+  ],
+  "execArgv": [
+    "--import=file:///home/user/airtribe-backend-projects/node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/import.mjs",
+    "--import=file:///home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/import.mjs",
+    "--enable-source-maps",
+    "--import=file:///home/user/airtribe-backend-projects/node_modules/@tapjs/processinfo/dist/esm/import.mjs"
+  ],
+  "NODE_OPTIONS": "\"--use-openssl-ca\" \"--max-old-space-size=8192\" \"--import=file:///home/user/airtribe-backend-projects/node_modules/@tapjs/processinfo/dist/esm/import.mjs\"",
+  "cwd": "/home/user/airtribe-backend-projects",
+  "pid": 646,
+  "ppid": 635,
+  "parent": null,
+  "uuid": "d3b11eac-8a31-4e99-99cf-40d1e7633252",
+  "files": [
+    "/home/user/airtribe-backend-projects/test/api.test.js",
+    "/home/user/airtribe-backend-projects/node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/import.mjs",
+    "/home/user/airtribe-backend-projects/node_modules/@isaacs/ts-node-temp-fork-for-pr-2009/import-loader.mjs",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/import.mjs",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/mock-service.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/is-relative-require.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/export-line.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/munge-mocks.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/resolve-mock-entry-point.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/service-key.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/call-site-like.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/require-resolve.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-all-conditional-values.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-all-conditions.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-unique-condition-sets.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-all-exports.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-all-local-imports.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-conditional-value.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-import.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/is-windows.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-conditional-values-list.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/parse.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/errors.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-named-exports-list.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/read-pkg.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-export.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/star-glob.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/to-path.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/file-exists.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/find-dep-package.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/to-file-url.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-dependency-export.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-package-import.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/read-json.js",
+    "/home/user/airtribe-backend-projects/node_modules/walk-up-path/dist/mjs/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/find-star-match.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/glob.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/has-magic.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/ignore.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/pattern.js",
+    "/home/user/airtribe-backend-projects/node_modules/path-scurry/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/walker.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/assert-valid-pattern.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/ast.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/escape.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/unescape.js",
+    "/home/user/airtribe-backend-projects/node_modules/minipass/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/processor.js",
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/brace-expressions.js",
+    "/home/user/airtribe-backend-projects/node_modules/lru-cache/dist/esm/index.js",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/loader.mjs",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/hooks.mjs",
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/mock-service-client.js",
+    "/home/user/airtribe-backend-projects/src/app.js",
+    "/home/user/airtribe-backend-projects/src/routes/index.js",
+    "/home/user/airtribe-backend-projects/src/utils/asyncHandler.js",
+    "/home/user/airtribe-backend-projects/src/middleware/auth.js",
+    "/home/user/airtribe-backend-projects/src/config/index.js",
+    "/home/user/airtribe-backend-projects/src/utils/errors.js",
+    "/home/user/airtribe-backend-projects/src/middleware/validate.js",
+    "/home/user/airtribe-backend-projects/src/models/transaction.js",
+    "/home/user/airtribe-backend-projects/src/controllers/userController.js",
+    "/home/user/airtribe-backend-projects/src/services/userService.js",
+    "/home/user/airtribe-backend-projects/src/services/fileStore.js",
+    "/home/user/airtribe-backend-projects/src/controllers/transactionController.js",
+    "/home/user/airtribe-backend-projects/src/services/transactionService.js",
+    "/home/user/airtribe-backend-projects/src/services/categorizer.js",
+    "/home/user/airtribe-backend-projects/src/controllers/summaryController.js",
+    "/home/user/airtribe-backend-projects/src/services/summaryService.js",
+    "/home/user/airtribe-backend-projects/src/services/budgetService.js",
+    "/home/user/airtribe-backend-projects/src/services/cache.js",
+    "/home/user/airtribe-backend-projects/src/controllers/budgetController.js",
+    "/home/user/airtribe-backend-projects/src/middleware/logger.js",
+    "/home/user/airtribe-backend-projects/src/middleware/cors.js",
+    "/home/user/airtribe-backend-projects/src/middleware/rateLimiter.js",
+    "/home/user/airtribe-backend-projects/src/middleware/errorHandler.js"
+  ],
+  "sources": {
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/import.mjs": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/import.mts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/mock-service.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/mock-service.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/is-relative-require.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/is-relative-require.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/export-line.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/export-line.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/munge-mocks.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/munge-mocks.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/resolve-mock-entry-point.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/resolve-mock-entry-point.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/dist/esm/service-key.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/mock/src/service-key.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/call-site-like.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/src/call-site-like.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/require-resolve.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/src/require-resolve.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-all-conditional-values.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/get-all-conditional-values.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-all-conditions.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/get-all-conditions.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-unique-condition-sets.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/get-unique-condition-sets.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-all-exports.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-all-exports.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-all-local-imports.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-all-local-imports.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-conditional-value.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-conditional-value.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-import.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-import.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/is-windows.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/is-windows.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-conditional-values-list.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/get-conditional-values-list.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/dist/esm/parse.js": [
+      "/home/user/airtribe-backend-projects/node_modules/@tapjs/stack/src/parse.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/errors.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/errors.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/get-named-exports-list.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/get-named-exports-list.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/read-pkg.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/read-pkg.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-export.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-export.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/star-glob.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/star-glob.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/to-path.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/to-path.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/file-exists.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/file-exists.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/find-dep-package.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/find-dep-package.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/to-file-url.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/to-file-url.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-dependency-export.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-dependency-export.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/resolve-package-import.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/resolve-package-import.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/read-json.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/read-json.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/walk-up-path/dist/mjs/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/walk-up-path/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/resolve-import/dist/esm/find-star-match.js": [
+      "/home/user/airtribe-backend-projects/node_modules/resolve-import/src/find-star-match.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/glob.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/glob.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/has-magic.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/has-magic.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/ignore.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/ignore.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/pattern.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/pattern.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/path-scurry/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/path-scurry/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/walker.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/walker.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/assert-valid-pattern.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/assert-valid-pattern.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/ast.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/ast.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/escape.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/escape.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/unescape.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/unescape.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minipass/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minipass/src/index.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/glob/dist/esm/processor.js": [
+      "/home/user/airtribe-backend-projects/node_modules/glob/src/processor.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/minimatch/dist/esm/brace-expressions.js": [
+      "/home/user/airtribe-backend-projects/node_modules/minimatch/src/brace-expressions.ts"
+    ],
+    "/home/user/airtribe-backend-projects/node_modules/lru-cache/dist/esm/index.js": [
+      "/home/user/airtribe-backend-projects/node_modules/lru-cache/src/index.ts"
+    ]
+  },
+  "root": "d3b11eac-8a31-4e99-99cf-40d1e7633252",
+  "externalID": "test/api.test.js",
+  "code": 0,
+  "signal": null,
+  "runtime": 1019.180136
+}

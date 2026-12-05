@@ -1,0 +1,75 @@
+TAP version 14
+# Subtest: health
+    ok 1 - should be equal
+    1..1
+ok 1 - health # time=20.281ms
+
+# Subtest: register and login
+    ok 1 - should be equal
+    ok 2 - hash not exposed
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    ok 6 - should be equal
+    1..6
+ok 2 - register and login # time=154.567ms
+
+# Subtest: auth required
+    ok 1 - should be equal
+    1..1
+ok 3 - auth required # time=2.683ms
+
+# Subtest: create transactions with validation and auto-categorization
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    1..5
+ok 4 - create transactions with validation and auto-categorization # time=18.144ms
+
+# Subtest: list, filter, get
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    1..5
+ok 5 - list, filter, get # time=25.957ms
+
+# Subtest: summary is cached and invalidated on change
+    ok 1 - should be equal
+    ok 2 - should be equivalent
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    ok 6 - should be equal
+    ok 7 - should be equal
+    1..7
+ok 6 - summary is cached and invalidated on change # time=13.369ms
+
+# Subtest: budget and tips
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - saved 20000 of 20000 target
+    ok 4 - should be equal
+    1..4
+ok 7 - budget and tips # time=6.97ms
+
+# Subtest: delete
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 8 - delete # time=6.429ms
+
+# Subtest: data is persisted to JSON files
+    ok 1 - should be equal
+    1..1
+ok 9 - data is persisted to JSON files # time=0.507ms
+
+# Subtest: rate limiter
+    ok 1 - should be equal
+    1..1
+ok 10 - rate limiter # time=5.601ms
+
+1..10
