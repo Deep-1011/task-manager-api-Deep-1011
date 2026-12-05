@@ -1,0 +1,15 @@
+{
+  "name": "smart-parking-lot",
+  "version": "1.0.0",
+  "description": "Low-level design and backend for a smart multi-floor parking lot",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "tap test/*.test.js --disable-coverage"
+  },
+  "author": "Deepshikha",
+  "license": "ISC",
+  "dependencies": { "express": "^4.18.2" },
+  "devDependencies": { "supertest": "^6.3.4", "tap": "^18.6.1" },
+  "engines": { "node": ">= 18.0.0" }
+}

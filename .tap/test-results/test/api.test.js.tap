@@ -1,0 +1,19 @@
+TAP version 14
+# Subtest: check-in / lookup / check-out over HTTP
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    ok 5 - should be equal
+    ok 6 - should be equal
+    ok 7 - should be equal
+    ok 8 - should be equal
+    1..8
+ok 1 - check-in / lookup / check-out over HTTP # time=36.039ms
+
+# Subtest: parallel HTTP check-ins
+    ok 1 - two medium + one large, then full
+    1..1
+ok 2 - parallel HTTP check-ins # time=8.728ms
+
+1..2
