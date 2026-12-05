@@ -1,0 +1,64 @@
+TAP version 14
+# Subtest: register users
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - duplicate email
+    ok 5 - validation
+    1..5
+ok 1 - register users # time=332.614ms
+
+# Subtest: login
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - should be equal
+    1..4
+ok 2 - login # time=373.854ms
+
+# Subtest: events need auth
+    ok 1 - should be equal
+    1..1
+ok 3 - events need auth # time=2.784ms
+
+# Subtest: organizer creates an event
+    ok 1 - should be equal
+    ok 2 - should be equal
+    1..2
+ok 4 - organizer creates an event # time=4.949ms
+
+# Subtest: attendee cannot create events
+    ok 1 - should be equal
+    1..1
+ok 5 - attendee cannot create events # time=1.914ms
+
+# Subtest: only the owner can update or delete
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    1..3
+ok 6 - only the owner can update or delete # time=3.896ms
+
+# Subtest: attendee registers and gets an email
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    ok 4 - no double registration
+    1..4
+ok 7 - attendee registers and gets an email # time=3.764ms
+
+# Subtest: participants and my registrations
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    1..3
+ok 8 - participants and my registrations # time=3.899ms
+
+# Subtest: unregister and delete
+    ok 1 - should be equal
+    ok 2 - should be equal
+    ok 3 - should be equal
+    1..3
+ok 9 - unregister and delete # time=4.552ms
+
+1..9
